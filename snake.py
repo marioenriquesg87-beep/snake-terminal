@@ -127,7 +127,7 @@ def game_loop(stdscr):
     # Welcome screen
     k = show_screen(stdscr,
         ["Usa las flechas o WASD para moverte.",
-         "Come la comida (●) para crecer.",
+         "Come la comida (*) para crecer.",
          "No choques con las paredes ni contigo.",
          "",
          "Presiona ESPACIO para empezar  |  Q para salir"],
